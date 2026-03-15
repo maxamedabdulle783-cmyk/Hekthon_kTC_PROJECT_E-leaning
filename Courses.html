@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="so">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BaroApp - Koorsyo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Courses.css">
+    <link rel="stylesheet" href="stayle.css">
+</head>
+
+<body>
+        <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">Eng.</div>
+                <span class="logo-text">Mohamed</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+
+            <!-- Desktop Menu -->
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Blog.html">Blog</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="Login.html" class="btn btn-outline-sm">login</a>
+                    <a href="Register.html" class="btn btn-primary-sm">Register</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- Top App Bar -->
+    <!-- <header class="app-bar">
+        <div class="app-bar-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">S</div>
+                <span class="logo-text">BaroApp</span>
+            </a>
+            <button class="menu-btn" aria-label="Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </header> -->
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <div class="search-box">
+            <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" placeholder="Raadi koorsadaada...">
+        </div>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="categories-scroll">
+        <div class="categories">
+            <button class="category-btn active">Dhamaan</button>
+            <button class="category-btn">Web Dev</button>
+            <button class="category-btn">Graphics</button>
+        </div>
+    </div>
+
+    <!-- Main ContentArea (Courses) -->
+    <main class="courses-container">
+        <!-- Course Card 1 -->
+        <article class="course-card">
+            <div class="course-image-wrapper">
+                <div class="badge badge-beginner">BILAAW</div>
+                <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=2070&auto=format&fit=crop"
+                    alt="HTML & CSS" class="course-image">
+            </div>
+            <div class="course-content">
+                <h3 class="course-title">Horumarka HTML & CSS: Noqo Web Designer</h3>
+                <div class="course-rating">
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+                    <span class="students">(1,240 Arday)</span>
+                </div>
+                <div class="course-footer">
+                    <span class="course-price">$19.99</span>
+                    <button class="btn-enroll">Baro Hada</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Course Card 2 -->
+        <article class="course-card">
+            <div class="course-image-wrapper">
+                <div class="badge badge-intermediate">DHEXDHEXAAD</div>
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072&auto=format&fit=crop"
+                    alt="JavaScript" class="course-image">
+            </div>
+            <div class="course-content">
+                <h3 class="course-title">Barashada JavaScript: Full Course</h3>
+                <div class="course-rating">
+                    <div class="stars">
+                        ★★★★<span class="star-empty">★</span>
+                    </div>
+                    <span class="students">(850 Arday)</span>
+                </div>
+                <div class="course-footer">
+                    <span class="course-price">$25.00</span>
+                    <button class="btn-enroll">Baro Hada</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Course Card 3 -->
+        <article class="course-card">
+            <div class="course-image-wrapper">
+                <div class="badge badge-advanced">HOREMARAY</div>
+                <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=2070&auto=format&fit=crop"
+                    alt="React Basics" class="course-image">
+            </div>
+            <div class="course-content">
+                <h3 class="course-title">React Basics: Dhisida Apps Casri ah</h3>
+                <div class="course-rating">
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+                    <span class="students">(420 Arday)</span>
+                </div>
+                <div class="course-footer">
+                    <span class="course-price">$29.99</span>
+                    <button class="btn-enroll">Baro Hada</button>
+                </div>
+            </div>
+        </article>
+
+        <button class="btn-load-more">Arag Koorsyo Dheeraad ah</button>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <a href="#" class="nav-item active">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            <span>Hoyga</span>
+        </a>
+        <a href="#" class="nav-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            </svg>
+            <span>Koorsooyinka</span>
+        </a>
+        <a href="#" class="nav-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span>Profile</span>
+        </a>
+    </nav>
+    <script src="courses.js"></script>
+</body>
+
+</html>

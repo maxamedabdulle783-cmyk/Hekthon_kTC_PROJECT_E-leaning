@@ -1,0 +1,14 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+.bodey{
+    background-color: #00877a;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    
+}
